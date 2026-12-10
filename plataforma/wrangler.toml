@@ -1,0 +1,11 @@
+name = "hondaisuki"
+main = "src/index.ts"
+compatibility_date = "2025-06-01"
+
+# Banco D1 (SQLite). Para produção: `npx wrangler d1 create hondaisuki`
+# e cole aqui o database_id que o comando mostrar.
+[[d1_databases]]
+binding = "DB"
+database_name = "hondaisuki"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"

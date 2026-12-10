@@ -1,0 +1,21 @@
+{
+  "name": "hondaisuki-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "banco:local": "wrangler d1 migrations apply hondaisuki --local",
+    "banco:producao": "wrangler d1 migrations apply hondaisuki --remote",
+    "publicar": "wrangler deploy",
+    "tipos": "tsc --noEmit",
+    "painel-falso": "node scripts/painel-falso.mjs"
+  },
+  "dependencies": {
+    "hono": "^4.6.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261116.1",
+    "typescript": "^5.6.0",
+    "wrangler": "^4.0.0"
+  }
+}

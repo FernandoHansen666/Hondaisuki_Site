@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0710">
+<title>Hondaisuki ・ ホンダ好き — o painel que gosta do seu Honda</title>
+<meta name="description" content="Uma telinha que entra no lugar do relógio do seu Honda antigo e mostra tudo o que o carro está fazendo, com a Isuki reagindo a cada acelerada.">
+<meta property="og:title" content="Hondaisuki ・ ホンダ好き">
+<meta property="og:description" content="Uma telinha no lugar do relógio do seu Honda antigo, com a Isuki reagindo a cada acelerada.">
+<meta property="og:image" content="img/compartilhar.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 0H32V26L26 32H0V6Z' fill='%23ff7eb9'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%230b0710' font-family='Georgia'%3E%E2%99%A1%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fontes/cinzel.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="module" src="https://unpkg.com/esp-web-tools@10.5.2/dist/web/install-button.js?module"></script>
+</head>
+<body>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============================ CABEÇALHO ============================ -->
+<header id="topo">
+  <a class="marca" href="#inicio" aria-label="Hondaisuki, início">
+    <span class="marca__cruz">&#10013;&#xFE0E;</span>HONDAISUKI<span class="marca__cor">&#9825;</span>
+  </a>
+  <nav id="menu" aria-label="Seções">
+    <a href="#isuki">Isuki</a>
+    <a href="#recursos">Recursos</a>
+    <a href="#firmware">Firmware</a>
+    <a href="#app">App</a>
+    <a href="#ligar">Ligar</a>
+  </nav>
+  <button id="idioma" class="topo__idioma" type="button" lang="en" aria-label="View the site in English">EN</button>
+  <a class="botao botao--cheio botao--pequeno topo__cta" href="#firmware">Instalar</a>
+  <button id="abrirMenu" class="topo__menu" aria-expanded="false" aria-controls="menu">
+    <span></span><span></span><span></span><b>Menu</b>
+  </button>
+</header>
+
+<main id="conteudo">
+
+<!-- ============================ HERÓI ============================ -->
+<section id="inicio" class="heroi">
+  <img class="heroi__arte" src="img/isuki-heroi.png" width="128" height="64" data-isuki="ciclo"
+       data-rotulo="A Isuki no display, passando por todos os humores"
+       alt="A Isuki, de jaqueta com spikes e presilhas de caveira, apoiada no volante com cara de tédio">
+  <div class="heroi__vidro"></div>
+  <div class="heroi__conteudo">
+    <p class="rotulo">// para quem ama Honda antigo</p>
+    <h1 class="glitch" data-texto="Hondaisuki">Hondaisuki</h1>
+    <p class="heroi__kana">ホンダ好き</p>
+    <p class="heroi__texto">
+      Hondaisuki é o display digital que substitui o relógio original do painel para entregar
+      telemetria em tempo real — RPM, velocidade, temperatura e consumo — com a personalidade da
+      <b>Isuki</b>, que reage à sua pilotagem.
+    </p>
+    <div class="heroi__acoes">
+      <a class="botao botao--cheio" href="#firmware">&#9889;&#xFE0E; Instalar o firmware</a>
+      <a class="botao botao--linha" href="#app">&#9825; Conheça o app</a>
+    </div>
+    <ul class="heroi__specs" aria-label="Destaques">
+      <li>Hondas antigos</li><li>Scanner</li><li>App no celular</li><li>Feito por entusiastas</li>
+    </ul>
+  </div>
+  <span class="heroi__canto heroi__canto--a" aria-hidden="true">v<span data-v="fw.versao">0.4</span> // civic 98</span>
+  <span class="heroi__canto heroi__canto--b" aria-hidden="true">&#10013; 好き &#9825;</span>
+  <a class="heroi__rolar" href="#isuki" aria-label="Rolar para baixo">&#8595;</a>
+</section>
+
+<div class="faixa" aria-hidden="true">
+  <div class="faixa__trilho">
+    <span>Hondas antigos</span><i>&#10013;</i><span>Isuki</span><i>&#9825;</i><span>0 a 100</span><i>&#10013;</i>
+    <span>Civic 98</span><i>&#9825;</i><span>Velocidade máxima</span><i>&#10013;</i><span>ホンダ好き</span><i>&#9825;</i>
+    <span>Hondas antigos</span><i>&#10013;</i><span>Isuki</span><i>&#9825;</i><span>0 a 100</span><i>&#10013;</i>
+    <span>Civic 98</span><i>&#9825;</i><span>Velocidade máxima</span><i>&#10013;</i><span>ホンダ好き</span><i>&#9825;</i>
+    <span>Hondas antigos</span><i>&#10013;</i><span>Isuki</span><i>&#9825;</i><span>0 a 100</span><i>&#10013;</i>
+    <span>Civic 98</span><i>&#9825;</i><span>Velocidade máxima</span><i>&#10013;</i><span>ホンダ好き</span><i>&#9825;</i>
+    <span>Hondas antigos</span><i>&#10013;</i><span>Isuki</span><i>&#9825;</i><span>0 a 100</span><i>&#10013;</i>
+    <span>Civic 98</span><i>&#9825;</i><span>Velocidade máxima</span><i>&#10013;</i><span>ホンダ好き</span><i>&#9825;</i>
+  </div>
+</div>
+
+<!-- ============================ ISUKI ============================ -->
+<section id="isuki" class="secao">
+  <header class="secao__titulo revela">
+    <p class="rotulo">01 // personagem</p>
+    <h2>A Isuki</h2>
+    <p class="secao__sub">Ela habita o display e acompanha o acelero junto com você.</p>
+  </header>
+  <div class="humores">
+    <article class="humor corte revela">
+      <img src="img/humor-tedio.png" width="128" height="64" loading="lazy" data-isuki="0" alt="Isuki entediada, com cara de sono">
+      <div class="humor__info"><span class="humor__num">01</span><h3>Tédio</h3><p>Giro baixo, carro parado. Cotovelo no volante e cara de quem quer ir embora.</p></div>
+    </article>
+    <article class="humor corte revela">
+      <img src="img/humor-normal.png" width="128" height="64" loading="lazy" data-isuki="1" alt="Isuki dirigindo tranquila">
+      <div class="humor__info"><span class="humor__num">02</span><h3>Normal</h3><p>Rodando no dia a dia. Mão no volante, tudo sob controle.</p></div>
+    </article>
+    <article class="humor corte revela">
+      <img src="img/humor-tensao.png" width="128" height="64" loading="lazy" data-isuki="2" alt="Isuki com cara séria, olhar fixo">
+      <div class="humor__info"><span class="humor__num">03</span><h3>Tensão</h3><p>O giro subiu. As duas mãos no volante e o olhar fixo na pista.</p></div>
+    </article>
+    <article class="humor corte revela">
+      <img src="img/humor-race.png" width="128" height="64" loading="lazy" data-isuki="3" alt="Isuki sorrindo, acelerando">
+      <div class="humor__info"><span class="humor__num">04</span><h3>Race</h3><p>Pé embaixo. O painel entra no modo Race com animação própria.</p></div>
+    </article>
+    <article class="humor corte revela">
+      <img src="img/humor-kawaii.png" width="128" height="64" loading="lazy" data-isuki="4" alt="Isuki feliz, de olhos fechados, cercada de corações">
+      <div class="humor__info"><span class="humor__num">05</span><h3>Kawaii</h3><p>Depois de 8 segundos ou mais no Race, ganha 6 segundos de pura felicidade.</p></div>
+    </article>
+    <article class="humor humor--alerta corte revela">
+      <img src="img/humor-choro.png" width="128" height="64" loading="lazy" data-isuki="5" alt="Isuki chorando com as mãos no rosto">
+      <div class="humor__info"><span class="humor__num">06</span><h3>Choro</h3><p>A luz da injeção acendeu. Hora de ler os códigos de erro.</p></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============================ RECURSOS ============================ -->
+<section id="recursos" class="secao secao--escura">
+  <header class="secao__titulo revela">
+    <p class="rotulo">02 // recursos</p>
+    <h2>O que ela faz</h2>
+  </header>
+  <div class="recursos revela">
+    <div class="abas corte" role="tablist" aria-label="Recursos">
+      <button role="tab" id="t-ecu" aria-controls="p-ecu" aria-selected="true" data-humor="1">Motor</button>
+      <button role="tab" id="t-tela" aria-controls="p-tela" aria-selected="false" tabindex="-1" data-humor="0">Tela</button>
+      <button role="tab" id="t-med" aria-controls="p-med" aria-selected="false" tabindex="-1" data-humor="3">Desempenho</button>
+      <button role="tab" id="t-log" aria-controls="p-log" aria-selected="false" tabindex="-1" data-humor="2">Histórico</button>
+      <button role="tab" id="t-cel" aria-controls="p-cel" aria-selected="false" tabindex="-1" data-humor="1">Celular</button>
+    </div>
+    <div class="recursos__corpo">
+      <div class="recursos__textos">
+        <div role="tabpanel" id="p-ecu" aria-labelledby="t-ecu" class="painel">
+          <h3>Conversa com o motor</h3>
+          <p>Ela se liga ao computador da injeção e mostra, na hora, o que o carro está fazendo: giro, velocidade, temperatura da água, bateria e muito mais.</p>
+          <ul class="lista-hud"><li><span>Ligação</span><b>um fio só (K-line) até a central da injeção</b></li><li><span>Sem fio</span><b>também funciona com adaptador Bluetooth</b></li><li><span>Avisos</span><b>diz o motivo da luz da injeção acesa</b></li></ul>
+        </div>
+        <div role="tabpanel" id="p-tela" aria-labelledby="t-tela" class="painel" hidden>
+          <h3>Três jeitos de ver</h3>
+          <p>A Isuki com os números principais, uma lista com todos os dados, ou só a Isuki em tela cheia. Três botõezinhos trocam de tela e abrem o menu.</p>
+          <ul class="lista-hud"><li><span>Relógio</span><b>continua mostrando a hora</b></li><li><span>Botões</span><b>três, no próprio painel</b></li><li><span>Tela</span><b>pequena e nítida, combina com o painel</b></li></ul>
+        </div>
+        <div role="tabpanel" id="p-med" aria-labelledby="t-med" class="painel" hidden>
+          <h3>Quanto o seu carro anda?</h3>
+          <p>Ela cronometra o 0 a 100 sozinha: é só sair com o carro parado. Guarda os seus recordes e mostra quanto o carro gastou na viagem.</p>
+          <ul class="lista-hud"><li><span>Recordes</span><b>0 a 100 e velocidade máxima</b></li><li><span>Viagem</span><b>distância e temperatura máxima</b></li><li><span>Consumo</span><b>quantos km por litro (estimado)</b></li></ul>
+        </div>
+        <div role="tabpanel" id="p-log" aria-labelledby="t-log" class="painel" hidden>
+          <h3>Guarda cada passeio</h3>
+          <p>Com um cartão de memória, ela anota tudo, segundo a segundo. Depois é só baixar pelo celular e abrir numa planilha.</p>
+          <ul class="lista-hud"><li><span>Cartão</span><b>micro SD comum</b></li><li><span>Arquivo</span><b>abre no Excel ou no Google Planilhas</b></li><li><span>Download</span><b>pelo celular, sem cabo</b></li></ul>
+        </div>
+        <div role="tabpanel" id="p-cel" aria-labelledby="t-cel" class="painel" hidden>
+          <h3>Configura pelo celular</h3>
+          <p>Ajuste tudo pelo celular, conectado direto nela, sem internet. Ou use o app para ver o painel na tela do telefone.</p>
+          <ul class="lista-hud"><li><span>Ajustes</span><b>pelo navegador do celular</b></li><li><span>App</span><b>painel ao vivo e diagnóstico</b></li><li><span>Bateria</span><b>desliga junto com o carro</b></li></ul>
+        </div>
+      </div>
+      <figure class="oled moldura">
+        <span class="moldura__rotulo">telinha // ao vivo</span>
+        <div class="oled__tela"><canvas id="isukiOled" width="128" height="64" data-isuki="1" role="img" aria-label="A Isuki na tela do painel"></canvas></div>
+        <figcaption id="humorNome">Humor: normal</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FIRMWARE ============================ -->
+<section id="firmware" class="secao">
+  <header class="secao__titulo revela">
+    <p class="rotulo">03 // instalação</p>
+    <h2>Instale pelo navegador</h2>
+    <p class="secao__sub">Sem baixar programa nenhum: ligue a Hondaisuki no computador com um cabo USB e clique em instalar.</p>
+  </header>
+  <div class="flasher revela">
+    <div class="flasher__ficha moldura">
+      <span class="moldura__rotulo">versão // estável</span>
+      <p class="flasher__versao">v<span data-v="fw.versao">0.4</span></p>
+      <ul class="lista-hud">
+        <li><span>Lançada em</span><b data-v="fw.data">--</b></li>
+        <li><span>Tamanho</span><b data-v="fw.tamanho">--</b></li>
+        <li><span>Placa</span><b>ESP32 DevKit</b></li>
+      </ul>
+      <esp-web-install-button manifest="firmware/manifest.json">
+        <button slot="activate" class="botao botao--cheio botao--largo">&#9889;&#xFE0E; Instalar agora</button>
+        <div slot="unsupported" class="aviso corte">
+          Este navegador não consegue instalar. Abra o site no <b>Chrome</b> ou no <b>Edge</b> do
+          computador, ou no Chrome do Android. No iPhone não funciona.
+        </div>
+        <div slot="not-allowed" class="aviso corte">A instalação só funciona com o site aberto em <b>https://</b>.</div>
+      </esp-web-install-button>
+    </div>
+    <ol class="passos">
+      <li><b>Abra este site no Chrome ou no Edge</b><span>No computador. No Android também dá, com um adaptador de cabo (OTG).</span></li>
+      <li><b>Ligue a Hondaisuki no computador</b><span>Use um cabo USB que passe dados: alguns cabos só carregam.</span></li>
+      <li><b>Escolha a porta</b><span>Vai aparecer uma lista. Escolha a que tiver um nome como CP210x, CH340 ou USB Serial. Não aparece nada? Instale o driver
+        <a href="https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers" rel="noopener">CP210x</a> ou
+        <a href="https://www.wch-ic.com/downloads/CH341SER_EXE.html" rel="noopener">CH340</a>.</span></li>
+      <li class="passos__alerta"><b>Atualizando? Não apague</b><span>Se o instalador perguntar se quer apagar o aparelho, só apague na primeira vez. Apagar zera os seus ajustes e recordes.</span></li>
+      <li><b>Espere cerca de 1 minuto</b><span>Não tire o cabo até terminar. Se não começar, segure o botão BOOT da placa enquanto clica em instalar.</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================ APP ============================ -->
+<section id="app" class="secao secao--escura">
+  <header class="secao__titulo revela">
+    <p class="rotulo">04 // app · em breve</p>
+    <h2>O painel no seu celular</h2>
+  </header>
+  <div class="app revela">
+    <div class="app__texto">
+      <p>Veja o painel na tela do celular, com a Isuki, enquanto dirige. O app também mede arrancadas, explica a luz da injeção acesa e guarda o histórico dos passeios.</p>
+      <ul class="lista-hud">
+        <li><span>Situação</span><b>em testes, quase pronto</b></li>
+        <li><span>Onde</span><b>Google Play</b></li>
+        <li><span>Funciona em</span><b>celulares Android</b></li>
+      </ul>
+      <p class="selo-breve corte"><span>&#9654;&#xFE0E;</span>Em breve na Google Play</p>
+    </div>
+    <ul class="ladrilhos">
+      <li class="corte"><i>&#9825;</i>Painel com a Isuki</li>
+      <li class="corte"><i>&#8767;</i>Gráficos em tempo real</li>
+      <li class="corte"><i>&#9888;&#xFE0E;</i>Luz da injeção explicada</li>
+      <li class="corte"><i>&#991;</i>0 a 100 e 1/4 de milha</li>
+      <li class="corte"><i>&#8856;</i>Frenagem</li>
+      <li class="corte"><i>&#9673;</i>Velocímetro conferido pelo GPS</li>
+      <li class="corte"><i>&#9881;&#xFE0E;</i>Indicador de marcha</li>
+      <li class="corte"><i>&#9636;</i>Consumo e tanque</li>
+      <li class="corte"><i>&#10022;</i>Alertas e hora de trocar a marcha</li>
+      <li class="corte"><i>&#8605;</i>Histórico dos passeios</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================ EM BREVE ============================ -->
+<section class="breve">
+  <div class="breve__bloco revela">
+    <p class="rotulo">// rede hondaisuki</p>
+    <h2>Em breve: rankings</h2>
+    <p>Vincule a sua Hondaisuki a uma conta, monte a garagem e compare o 0 a 100 com quem tem o mesmo carro.</p>
+  </div>
+</section>
+
+<!-- ============================ LIGAR NO CARRO ============================ -->
+<section id="ligar" class="secao">
+  <header class="secao__titulo revela">
+    <p class="rotulo">05 // no carro</p>
+    <h2>Como ligar no carro</h2>
+    <p class="secao__sub">Feita para Hondas OBD1, da época de 92 a 2000. Sem cortar o painel: ela usa os conectores que o carro já tem.</p>
+  </header>
+  <div class="ligar revela">
+    <ol class="passos">
+      <li><b>Tire o relógio original</b><span>A Hondaisuki entra no lugar dele e pega a energia do mesmo conector.</span></li>
+      <li><b>Conecte na porta OBD1</b><span>É a porta de diagnóstico da central da injeção, atrás do tapete do lado do passageiro. Dá para ligar pelo fio K-line direto ou por um adaptador Bluetooth encaixado nela.</span></li>
+      <li><b>Vire a chave</b><span>Ela acorda sozinha e já começa a mostrar o que o carro está fazendo. Desligou o carro, ela dorme.</span></li>
+    </ol>
+    <div class="moldura">
+      <span class="moldura__rotulo">ligação // resumo</span>
+      <ul class="lista-hud">
+        <li><span>Energia</span><b>conector do relógio original</b></li>
+        <li><span>Dados</span><b>porta OBD1 da injeção</b></li>
+        <li><span>Cabo</span><b>K-line direto ou adaptador Bluetooth</b></li>
+        <li><span>Chave</span><b>liga e desliga junto com o carro</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================ RODAPÉ ============================ -->
+<footer class="rodape">
+  <div class="rodape__marca">
+    <span class="marca"><span class="marca__cruz">&#10013;&#xFE0E;</span>HONDAISUKI<span class="marca__cor">&#9825;</span></span>
+    <span class="rodape__kana">ホンダ好き</span>
+  </div>
+  <nav class="rodape__links" aria-label="Rodapé">
+    <a href="#firmware">Firmware</a><a href="#app">App</a><a href="#ligar">Ligar</a>
+    <a href="https://github.com/FernandoHansen666/Hondaisuki-Honda-OBD1-Dash" rel="noopener">GitHub</a>
+  </nav>
+  <p class="rodape__legal">© 2026 Hondaisuki Project · código aberto · feito por entusiastas. Use por sua conta e risco.</p>
+</footer>
+
+<script src="isuki-fun.js"></script>
+<script src="site.js"></script>
+<script src="idioma.js"></script>
+</body>
+</html>
