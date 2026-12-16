@@ -14,8 +14,12 @@ cantos cortados, seções numeradas).
 | `site/img/` | os mesmos quadros em PNG (sem JavaScript e imagem de compartilhar) |
 | `site/fontes/` | Cinzel e Share Tech Mono, hospedadas no próprio site |
 | `site/versoes.json` | versões e tamanhos mostrados nas páginas |
+| `site/favicon.*`, `site/icone-*.png`, `site/apple-touch-icon.png` | ícones do site (aba, Google e tela inicial do celular), gerados por `ferramentas/favicon.mjs` |
+| `site/sitemap.xml`, `site/robots.txt` | o que os buscadores devem ler. Página nova no site → acrescentar no sitemap |
+| `site/<chave>.txt` | chave do IndexNow (avisa Bing e Yandex quando o site muda). Não apagar |
 | `ferramentas/atualizar-binarios.mjs` | compila o firmware para o webflasher |
 | `ferramentas/isuki-fun.mjs` | copia a Isuki do firmware para o site (`isuki-fun.js` e `img/`) |
+| `ferramentas/favicon.mjs` | desenha os ícones do site (coração em pixel art, 16x16) |
 | `plataforma/` | contas, rankings e API do painel (Cloudflare). **Guardada, não publicada.** |
 | `docs/CONTRATO_API.md` | contrato da API que o firmware usará quando a plataforma for ao ar |
 

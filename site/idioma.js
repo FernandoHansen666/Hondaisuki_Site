@@ -2,14 +2,16 @@
 // texto, pela forma exata como aparece no HTML (espaços juntados). Texto novo no HTML sem
 // entrada aqui continua em português no modo inglês: no console, IDIOMA.faltando() lista.
 //
-// Escolha: ?lang=en / ?lang=pt na URL, depois a última escolha (localStorage), depois o
-// idioma do navegador (português -> pt, qualquer outro -> en).
+// Escolha: ?lang=en / ?lang=pt na URL, depois a última escolha (localStorage); sem nenhuma
+// das duas, português. Não segue o idioma do navegador: o Google renderiza em inglês e
+// indexaria a página traduzida.
 const EN = {
   // ---------- página e cabeçalho ----------
   'Hondaisuki ・ ホンダ好き — o painel que gosta do seu Honda': 'Hondaisuki ・ ホンダ好き — the dash that loves your Honda',
   'Pular para o conteúdo': 'Skip to content',
   'Recursos': 'Features',
   'Ligar': 'Hook up',
+  'Privacidade': 'Privacy',
   'Instalar': 'Install',
   'Hondaisuki, início': 'Hondaisuki, home',
   'Seções': 'Sections',
@@ -254,7 +256,6 @@ const IDIOMA = (() => {
 
   let inicial = new URLSearchParams(location.search).get('lang');
   if (!inicial) try { inicial = localStorage.getItem('idioma'); } catch {}
-  if (!inicial) inicial = (navigator.languages || [navigator.language]).some((l) => /^pt/i.test(l)) ? 'pt' : 'en';
   aplicar(inicial === 'en' ? 'en' : 'pt');
 
   return { t, aplicar, faltando, get atual() { return atual; } };
