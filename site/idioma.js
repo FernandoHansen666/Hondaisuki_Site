@@ -216,7 +216,7 @@ const EN = {
   'em desenvolvimento': 'in development',
   'Cabelo branco até a cintura, laço preto, vestido listrado e coturno de plataforma. É a próxima personagem do painel.':
     'Waist-length white hair, a black bow, a striped dress and platform boots. She’s the dash’s next character.',
-  '✝ Arte conceitual desenhada à mão por <b>Null Monarch</b> \u2620\uFE0E': '✝ Concept art hand-drawn by <b>Null Monarch</b> \u2620\uFE0E',
+  '✝ Arte conceitual desenhada à mão por <b>Steam Monarch</b> \u2620\uFE0E': '✝ Concept art hand-drawn by <b>Steam Monarch</b> \u2620\uFE0E',
 
   // ---------- rodapé ----------
   'Rodapé': 'Footer',

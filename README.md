@@ -12,7 +12,7 @@ cantos cortados, seções numeradas).
 | `site/isuki-fun.js` | os quadros da Isuki do Modo Fun (128x64), copiados de `src/isuki_fun.h` do firmware; o `site.js` anima como o painel |
 | `site/idioma.js` | versão em inglês (botão PT/EN no cabeçalho): tradução de cada texto do HTML. Texto novo no HTML precisa de entrada lá; no console, `IDIOMA.faltando()` lista o que falta |
 | `site/img/` | os mesmos quadros em PNG (sem JavaScript e imagem de compartilhar) |
-| `site/arte/` | seção "Como ela nasceu": arte conceitual da Isuki e da Ph4nt0m.Bin (por Null Monarch), recortes dos rostos e o time-lapse, em versões leves para a web. Os originais ficam em `referencias/arte-conceitual/` (fora do site) |
+| `site/arte/` | seção "Como ela nasceu": arte conceitual da Isuki e da Ph4nt0m.Bin (por Steam Monarch), recortes dos rostos e o time-lapse, em versões leves para a web. Os originais ficam em `referencias/arte-conceitual/` (fora do site) |
 | `site/fontes/` | Cinzel e Share Tech Mono, hospedadas no próprio site |
 | `site/versoes.json` | versões e tamanhos mostrados nas páginas |
 | `site/favicon.*`, `site/icone-*.png`, `site/apple-touch-icon.png` | ícones do site (aba, Google e tela inicial do celular), gerados por `ferramentas/favicon.mjs` |
