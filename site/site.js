@@ -185,3 +185,15 @@ fetch('versoes.json', { cache: 'no-cache' }).then((r) => r.json()).then((v) => {
     if (t) el.textContent = t;
   }
 }).catch(() => {});
+
+// ---------- time-lapse da arte: toca sozinho (mudo) só enquanto está na tela ----------
+const timelapse = $('#timelapse');
+if (timelapse && !parado) {
+  let mexeu = false, pausaMinha = false;               // pausou na mão: para de tocar sozinho
+  timelapse.addEventListener('pause', () => { if (pausaMinha) pausaMinha = false; else mexeu = true; });
+  new IntersectionObserver(([it]) => {
+    if (mexeu) return;
+    if (it.isIntersecting) timelapse.play().catch(() => {});
+    else if (!timelapse.paused) { pausaMinha = true; timelapse.pause(); }
+  }, { threshold: 0.4 }).observe(timelapse);
+}

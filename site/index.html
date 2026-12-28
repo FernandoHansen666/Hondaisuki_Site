@@ -71,6 +71,7 @@
     <a href="#firmware">Firmware</a>
     <a href="#app">App</a>
     <a href="#ligar">Ligar</a>
+    <a href="#arte">Arte</a>
   </nav>
   <button id="idioma" class="topo__idioma" type="button" lang="en" aria-label="View the site in English">EN</button>
   <a class="botao botao--cheio botao--pequeno topo__cta" href="#firmware">Instalar</a>
@@ -310,6 +311,57 @@
   </div>
 </section>
 
+<!-- ============================ ARTE / CRIAÇÃO ============================ -->
+<section id="arte" class="secao secao--escura">
+  <header class="secao__titulo revela">
+    <p class="rotulo">06 // criação</p>
+    <h2>Como ela nasceu</h2>
+    <p class="secao__sub">Antes de virar pixel, a Isuki foi desenhada à mão. Do primeiro rabisco até a arte final, com a próxima personagem ao lado dela.</p>
+  </header>
+  <div class="arte">
+    <figure class="moldura arte__peca revela">
+      <span class="moldura__rotulo">time-lapse // do rabisco à cor</span>
+      <video class="arte__midia" id="timelapse" src="arte/timelapse.mp4" poster="arte/timelapse-capa.webp"
+             width="576" height="768" muted loop playsinline controls preload="none"
+             aria-label="Vídeo acelerado do desenho da Isuki e da Ph4nt0m.Bin, do rascunho à arte colorida"></video>
+      <figcaption>30 segundos de desenho acelerado</figcaption>
+    </figure>
+    <figure class="moldura arte__peca revela">
+      <span class="moldura__rotulo">arte final // conceito</span>
+      <a class="arte__ampliar" href="arte/isuki-e-phantom.jpg" target="_blank" rel="noopener">
+        <img class="arte__midia" src="arte/isuki-e-phantom.webp" width="1080" height="1440" loading="lazy"
+             alt="A Isuki, de cabelo vermelho e jaqueta de couro, ao lado da Ph4nt0m.Bin, de cabelo branco e vestido gótico">
+      </a>
+      <figcaption>Clique para ver em tamanho grande</figcaption>
+    </figure>
+  </div>
+  <div class="personagens">
+    <article class="personagem corte revela">
+      <div class="personagem__retratos">
+        <img src="arte/rosto-isuki.webp" width="440" height="440" loading="lazy" alt="Rosto da Isuki no desenho original">
+        <div class="personagem__pixel"><img src="img/humor-normal.png" width="128" height="64" loading="lazy" data-isuki="1" alt="A mesma Isuki em pixel art, no display"></div>
+      </div>
+      <div class="personagem__info">
+        <span class="personagem__tag">no painel</span>
+        <h3>Isuki</h3>
+        <p>Cabelo vermelho preso em dois coques com presilhas de caveira, olheiras, coleira de spikes e jaqueta de couro. A versão em pixel do display foi gerada a partir deste conceito.</p>
+      </div>
+    </article>
+    <article class="personagem personagem--nova corte revela">
+      <div class="personagem__retratos">
+        <img src="arte/rosto-phantom.webp" width="440" height="440" loading="lazy" alt="Rosto da Ph4nt0m.Bin no desenho original">
+        <div class="personagem__pixel personagem__pixel--vazio"><span>pixel art em breve</span></div>
+      </div>
+      <div class="personagem__info">
+        <span class="personagem__tag">em desenvolvimento</span>
+        <h3>Ph4nt0m.Bin</h3>
+        <p>Cabelo branco até a cintura, laço preto, vestido listrado e coturno de plataforma. É a próxima personagem do painel.</p>
+      </div>
+    </article>
+  </div>
+  <p class="arte__credito">✝ Arte conceitual desenhada à mão por <b>Null Monarch</b> &#9760;&#xFE0E;</p>
+</section>
+
 </main>
 
 <!-- ============================ RODAPÉ ============================ -->
@@ -319,7 +371,7 @@
     <span class="rodape__kana">ホンダ好き</span>
   </div>
   <nav class="rodape__links" aria-label="Rodapé">
-    <a href="#firmware">Firmware</a><a href="#app">App</a><a href="#ligar">Ligar</a>
+    <a href="#firmware">Firmware</a><a href="#app">App</a><a href="#ligar">Ligar</a><a href="#arte">Arte</a>
     <a href="https://github.com/FernandoHansen666/Hondaisuki-Honda-OBD1-Dash" rel="noopener">GitHub</a>
     <a href="privacidade.html">Privacidade</a>
   </nav>

@@ -192,6 +192,32 @@ const EN = {
   'Chave': 'Key',
   'liga e desliga junto com o carro': 'turns on and off with the car',
 
+  // ---------- arte / criação ----------
+  'Arte': 'Art',
+  '06 // criação': '06 // creation',
+  'Como ela nasceu': 'How she was born',
+  'Antes de virar pixel, a Isuki foi desenhada à mão. Do primeiro rabisco até a arte final, com a próxima personagem ao lado dela.':
+    'Before she became pixels, Isuki was drawn by hand. From the first sketch to the final art, with the next character by her side.',
+  'time-lapse // do rabisco à cor': 'time-lapse // from sketch to color',
+  'Vídeo acelerado do desenho da Isuki e da Ph4nt0m.Bin, do rascunho à arte colorida':
+    'Sped-up video of Isuki and Ph4nt0m.Bin being drawn, from rough sketch to colored art',
+  '30 segundos de desenho acelerado': '30 seconds of sped-up drawing',
+  'arte final // conceito': 'final art // concept',
+  'A Isuki, de cabelo vermelho e jaqueta de couro, ao lado da Ph4nt0m.Bin, de cabelo branco e vestido gótico':
+    'Isuki, with red hair and a leather jacket, next to Ph4nt0m.Bin, with white hair and a gothic dress',
+  'Clique para ver em tamanho grande': 'Click to see it full size',
+  'Rosto da Isuki no desenho original': 'Isuki’s face in the original drawing',
+  'A mesma Isuki em pixel art, no display': 'The same Isuki in pixel art, on the display',
+  'no painel': 'on the dash',
+  'Cabelo vermelho preso em dois coques com presilhas de caveira, olheiras, coleira de spikes e jaqueta de couro. A versão em pixel do display foi gerada a partir deste conceito.':
+    'Red hair in two buns with skull clips, dark eye bags, a spiked choker and a leather jacket. Her pixel version on the display was generated from this concept.',
+  'Rosto da Ph4nt0m.Bin no desenho original': 'Ph4nt0m.Bin’s face in the original drawing',
+  'pixel art em breve': 'pixel art coming soon',
+  'em desenvolvimento': 'in development',
+  'Cabelo branco até a cintura, laço preto, vestido listrado e coturno de plataforma. É a próxima personagem do painel.':
+    'Waist-length white hair, a black bow, a striped dress and platform boots. She’s the dash’s next character.',
+  '✝ Arte conceitual desenhada à mão por <b>Null Monarch</b> \u2620\uFE0E': '✝ Concept art hand-drawn by <b>Null Monarch</b> \u2620\uFE0E',
+
   // ---------- rodapé ----------
   'Rodapé': 'Footer',
   '© 2026 Hondaisuki Project · código aberto · feito por entusiastas. Use por sua conta e risco.':
