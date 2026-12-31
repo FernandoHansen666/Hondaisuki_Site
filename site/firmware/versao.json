@@ -1,9 +1,9 @@
 {
-  "versao": "0.6",
+  "versao": "0.7",
   "placa": "hondaisuki-v1",
-  "arquivo": "update_0.6.hds",
-  "tam": 856880,
-  "sha256": "3f3b0b0a1f975710f1378bad077c5b17732d5106f26a103a17daf3fbd0d9ae05",
+  "arquivo": "update_0.7.hds",
+  "tam": 857008,
+  "sha256": "affceccebdb99291b5e5bd9e92eef8de08e966b03e1d9cab814a0311ef7e1cf0",
   "data": "2026-12-31",
-  "notas": "Menu Sistema > Atualizar (SD) mostra só OK ou -- (o texto não passa mais por cima)."
+  "notas": "Atualização mais rápida: a versão nova se confirma em 15 s e a assinatura é conferida uma vez só."
 }
