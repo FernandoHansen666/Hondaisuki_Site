@@ -1,9 +1,9 @@
 {
-  "versao": "0.5",
+  "versao": "0.6",
   "placa": "hondaisuki-v1",
-  "arquivo": "update_0.5.hds",
-  "tam": 856896,
-  "sha256": "2ec1e1566ed0ad4236e297cd7f5ffb7428b2abccaa4ea84112e836669e000311",
-  "data": "2026-12-30",
-  "notas": "Atualização pelo navegador (cabo USB) e pelo app (Bluetooth). Wi-Fi removido do painel. Personagem Ph4nt0m."
+  "arquivo": "update_0.6.hds",
+  "tam": 856880,
+  "sha256": "3f3b0b0a1f975710f1378bad077c5b17732d5106f26a103a17daf3fbd0d9ae05",
+  "data": "2026-12-31",
+  "notas": "Menu Sistema > Atualizar (SD) mostra só OK ou -- (o texto não passa mais por cima)."
 }
