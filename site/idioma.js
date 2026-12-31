@@ -178,8 +178,8 @@ const EN = {
   'Conferindo o arquivo na Hondaisuki…': 'Checking the file on the Hondaisuki…',
   'O arquivo chegou com defeito na Hondaisuki. Tente de novo.': 'The file arrived damaged on the Hondaisuki. Try again.',
   'Por segurança, a Hondaisuki não instala com o carro andando. Pare o carro e tente de novo.': 'For safety, the Hondaisuki won’t install while the car is moving. Stop the car and try again.',
-  'A Hondaisuki recusou o arquivo: a assinatura não confere. Não instalou nada; a versão atual continua.':
-    'The Hondaisuki refused the file: the signature doesn’t match. Nothing was installed; the current version stays.',
+  'A Hondaisuki recusou o arquivo: ele não passou na conferência de arquivo oficial. Não instalou nada; a versão atual continua.':
+    'The Hondaisuki refused the file: it didn’t pass the official-file check. Nothing was installed; the current version stays.',
   'A Hondaisuki não achou o arquivo recebido. Tente de novo para enviar outra vez.': 'The Hondaisuki couldn’t find the received file. Try again to send it once more.',
   'A Hondaisuki não instala uma versão mais antiga que a dela.': 'The Hondaisuki won’t install a version older than its own.',
   'Esta atualização não é para esta placa. Não instalou nada.': 'This update isn’t for this board. Nothing was installed.',

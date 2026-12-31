@@ -367,7 +367,7 @@
 
   const MSG_INSTALAR = {
     andando: 'Por segurança, a Hondaisuki não instala com o carro andando. Pare o carro e tente de novo.',
-    assinatura: 'A Hondaisuki recusou o arquivo: a assinatura não confere. Não instalou nada; a versão atual continua.',
+    assinatura: 'A Hondaisuki recusou o arquivo: ele não passou na conferência de arquivo oficial. Não instalou nada; a versão atual continua.',
     sem_arquivo: 'A Hondaisuki não achou o arquivo recebido. Tente de novo para enviar outra vez.',
     versao_antiga: 'A Hondaisuki não instala uma versão mais antiga que a dela.',
     placa: 'Esta atualização não é para esta placa. Não instalou nada.',
