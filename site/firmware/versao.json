@@ -1,0 +1,9 @@
+{
+  "versao": "0.5",
+  "placa": "hondaisuki-v1",
+  "arquivo": "update_0.5.hds",
+  "tam": 856896,
+  "sha256": "2ec1e1566ed0ad4236e297cd7f5ffb7428b2abccaa4ea84112e836669e000311",
+  "data": "2026-12-30",
+  "notas": "Atualização pelo navegador (cabo USB) e pelo app (Bluetooth). Wi-Fi removido do painel. Personagem Ph4nt0m."
+}
