@@ -256,7 +256,29 @@ a{color:var(--pink)}
 .flasher{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:start}
 .flasher__versao{margin:6px 0 0;font-family:var(--titulo);font-weight:900;font-size:clamp(54px,7vw,84px);line-height:1;color:var(--pink);
   text-shadow:0 0 30px var(--brilho)}
-esp-web-install-button{display:block;margin-top:18px}
+/* atualizar pelo navegador (atualizar.js) */
+#atualizar [hidden]{display:none!important}
+.atualizar__notas{margin:2px 0 14px;color:var(--mut);font-size:15px}
+.atualizar__nota{margin:14px 0 0;padding-left:12px;border-left:2px solid var(--rubi);color:#ffd3de;font-size:15px}
+.atualizar__estado{margin:16px 0 12px;font-size:15.5px;line-height:1.5}
+.atualizar__estado:empty{display:none}
+.atualizar__estado[data-tipo="ok"]{color:var(--pink)}
+.atualizar__estado[data-tipo="aviso"]{color:#ffd38a}
+.atualizar__estado[data-tipo="erro"]{color:#ffb3c4}
+.atualizar__barra{height:10px;margin:0 0 8px;background:#ffffff12;overflow:hidden}
+.atualizar__barra i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink2),var(--pink));transition:width .3s}
+.atualizar__barra--esperando i{width:30%;animation:vaivem 1.3s ease-in-out infinite alternate}
+@keyframes vaivem{from{transform:translateX(-100%)}to{transform:translateX(340%)}}
+.atualizar__progresso{margin:0 0 14px;font-family:var(--mono);font-size:12.5px;letter-spacing:1px;color:var(--mut)}
+.atualizar__progresso:empty{display:none}
+#at-botao{margin-top:18px}
+#at-botao[disabled]{opacity:.55;cursor:progress}
+.atualizar__log{margin-top:18px}
+.atualizar__log summary{cursor:pointer;font-family:var(--mono);font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--mut)}
+.atualizar__log pre{max-height:220px;overflow:auto;margin:8px 0 0;padding:10px 12px;background:#0007;border:1px solid #ffffff10;
+  font-family:var(--mono);font-size:11.5px;line-height:1.45;white-space:pre-wrap;word-break:break-all;color:#cbb8da}
+.atualizar__log pre:empty::before{content:'—';color:var(--mut)}
+@media (prefers-reduced-motion:reduce){.atualizar__barra--esperando i{animation:none;width:100%;opacity:.5}}
 .passos{list-style:none;margin:0;padding:0;counter-reset:p}
 .passos li{counter-increment:p;position:relative;padding:4px 0 26px 70px;border-left:1px solid var(--line);margin-left:22px}
 .passos li:last-child{border-left-color:transparent;padding-bottom:0}

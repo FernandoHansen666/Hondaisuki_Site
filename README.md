@@ -1,14 +1,15 @@
 # Hondaisuki ・ ホンダ好き — site
 
-Site do projeto Hondaisuki, publicado no GitHub Pages: apresentação, **instalação do
-firmware pelo navegador** (webflasher), o app (em breve na Google Play) e como ligar no carro.
+Site do projeto Hondaisuki, publicado no GitHub Pages: apresentação, **atualização do
+firmware pelo navegador**, o app (em breve na Google Play) e como ligar no carro.
 Uma página só, com as cores do app e estrutura de site de jogo (herói em tela cheia,
 cantos cortados, seções numeradas).
 
 | Pasta | O que é |
 |---|---|
 | `site/` | o site estático que vai para o GitHub Pages (HTML, CSS e JS puros, sem build) |
-| `site/firmware/` | `hondaisuki.bin` (firmware completo) e `manifest.json` do ESP Web Tools |
+| `site/firmware/` | `versao.json` e `update_<versao>.hds` da versão atual (firmware criptografado e assinado; pode ser público). O app Android lê o mesmo `versao.json`. **Nunca** um `.bin` aberto |
+| `site/atualizar.js` | atualizar pelo navegador: manda o `.hds` pelo cabo USB (Web Serial) para a Hondaisuki, que confere e instala sozinha |
 | `site/isuki-fun.js` | os quadros da Isuki do Modo Fun (128x64), copiados de `src/isuki_fun.h` do firmware; o `site.js` anima como o painel |
 | `site/idioma.js` | versão em inglês (botão PT/EN no cabeçalho): tradução de cada texto do HTML. Texto novo no HTML precisa de entrada lá; no console, `IDIOMA.faltando()` lista o que falta |
 | `site/img/` | os mesmos quadros em PNG (sem JavaScript e imagem de compartilhar) |
@@ -18,7 +19,7 @@ cantos cortados, seções numeradas).
 | `site/favicon.*`, `site/icone-*.png`, `site/apple-touch-icon.png` | ícones do site (aba, Google e tela inicial do celular), gerados por `ferramentas/favicon.mjs` |
 | `site/sitemap.xml`, `site/robots.txt` | o que os buscadores devem ler. Página nova no site → acrescentar no sitemap |
 | `site/<chave>.txt` | chave do IndexNow (avisa Bing e Yandex quando o site muda). Não apagar |
-| `ferramentas/atualizar-binarios.mjs` | compila o firmware para o webflasher |
+| `ferramentas/publicar-firmware.mjs` | copia o `.hds` já empacotado da pasta do firmware para `site/firmware/` |
 | `ferramentas/isuki-fun.mjs` | copia a Isuki do firmware para o site (`isuki-fun.js` e `img/`) |
 | `ferramentas/favicon.mjs` | desenha os ícones do site (coração em pixel art, 16x16) |
 | `plataforma/` | contas, rankings e API do painel (Cloudflare). **Guardada, não publicada.** |
@@ -31,8 +32,8 @@ cd site
 python -m http.server 8000
 ```
 
-Abra http://127.0.0.1:8000. O webflasher também funciona assim, porque `127.0.0.1`
-conta como endereço seguro para o navegador.
+Abra http://127.0.0.1:8000. A atualização pelo cabo também funciona assim, porque
+`127.0.0.1` conta como endereço seguro para o navegador.
 
 ## Publicar no GitHub Pages
 
@@ -45,34 +46,32 @@ conta como endereço seguro para o navegador.
 
 ## Lançar uma versão nova do firmware
 
-1. Mude `FW_VERSAO` em `Hondaisuki_Main.ino`, se for o caso.
+O site não compila, não empacota e não tem chave nenhuma. O firmware é criptografado
+e assinado no PC do dono, na pasta do firmware, que deixa em `dist/`:
+`versao.json` (versão, arquivo, tamanho, SHA-256, placa, data e notas) e `update_<versao>.hds`.
+
+1. Empacote a versão nova na pasta do firmware (lá, não aqui).
 2. Rode:
    ```
-   node ferramentas/atualizar-binarios.mjs
+   node ferramentas/publicar-firmware.mjs
    ```
-   Ele compila o firmware com o arduino-cli (ESP32, *Huge APP*) numa pasta temporária,
-   junta bootloader, partições e programa num único `.bin`, reescreve o `manifest.json`
-   e atualiza `versoes.json`. A pasta do firmware não é alterada.
-   O app vai para a Google Play, então o site não distribui o APK.
+   Ele confere tamanho e SHA-256 do `.hds` contra o `versao.json` (se não baterem, para
+   sem copiar nada), copia os dois para `site/firmware/`, apaga o que sobrou de versões
+   anteriores e atualiza `versoes.json` e a versão no `index.html`. Versão de teste
+   (ex.: `0.4-teste`) é recusada; para só conferir, use `--destino <pasta>`.
+   A pasta do firmware pode ser trocada com a variável `HONDAISUKI_FIRMWARE`.
 3. Se os desenhos da Isuki mudaram (`src/isuki_fun.h`), rode também
    `node ferramentas/isuki-fun.mjs`.
 4. Faça commit e push.
 
-O script procura o `arduino-cli` no PATH. Se ele estiver em outro lugar:
+## Atualizar pelo navegador
 
-```powershell
-$env:ARDUINO_CLI = "C:\caminho\arduino-cli.exe"; node ferramentas/atualizar-binarios.mjs
-```
-
-Outros caminhos (firmware, bibliotecas) também podem ser trocados por variáveis de
-ambiente; veja o topo do script.
-
-## Webflasher
-
-Usa o [ESP Web Tools](https://esphome.github.io/esp-web-tools/) 10.5.2, carregado do unpkg.
-Funciona no Chrome e no Edge do computador e no Chrome do Android; não funciona no
-iPhone. A instalação pergunta se deve apagar o aparelho: apagar zera as configurações e
-os recordes guardados na Hondaisuki.
+A Hondaisuki já sai gravada; a primeira gravação é feita pelo dono antes de entregar.
+O site só atualiza uma placa que já está rodando: `atualizar.js` abre a porta USB
+(Web Serial, só Chrome e Edge do computador), manda o `.hds` em blocos de 4 KB com
+CRC32 e a placa confere, descriptografa e instala. Se o envio cair, ele continua de
+onde parou. O protocolo (linhas `@HDS {json}` na serial, a 115200) está no topo do
+`atualizar.js`; quem define é o firmware.
 
 ## Quando ligar a rede social
 

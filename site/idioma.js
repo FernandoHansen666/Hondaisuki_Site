@@ -12,7 +12,7 @@ const EN = {
   'Recursos': 'Features',
   'Ligar': 'Hook up',
   'Privacidade': 'Privacy',
-  'Instalar': 'Install',
+  'Atualizar': 'Update',
   'Hondaisuki, início': 'Hondaisuki, home',
   'Seções': 'Sections',
   'Uma telinha que entra no lugar do relógio do seu Honda antigo e mostra tudo o que o carro está fazendo, com a Isuki reagindo a cada acelerada.':
@@ -24,7 +24,7 @@ const EN = {
   '// para quem ama Honda antigo': '// for classic Honda lovers',
   'Hondaisuki é o display digital que substitui o relógio original do painel para entregar telemetria em tempo real — RPM, velocidade, temperatura e consumo — com a personalidade da <b>Isuki</b>, que reage à sua pilotagem.':
     'Hondaisuki is the digital display that replaces the stock dash clock to deliver real-time telemetry — RPM, speed, temperature and fuel economy — with the personality of <b>Isuki</b>, who reacts to the way you drive.',
-  '⚡︎ Instalar o firmware': '⚡︎ Install the firmware',
+  '\u26A1\uFE0E Atualizar o firmware': '\u26A1\uFE0E Update the firmware',
   '♡ Conheça o app': '♡ Meet the app',
   'Hondas antigos': 'Classic Hondas',
   'App no celular': 'Phone app',
@@ -114,32 +114,100 @@ const EN = {
   'Humor: tensão': 'Mood: tense',
   'Humor: race': 'Mood: race',
 
-  // ---------- firmware ----------
-  '03 // instalação': '03 // install',
-  'Instale pelo navegador': 'Install from your browser',
-  'Sem baixar programa nenhum: ligue a Hondaisuki no computador com um cabo USB e clique em instalar.':
-    'No software to download: plug the Hondaisuki into your computer with a USB cable and click install.',
-  'versão // estável': 'version // stable',
+  // ---------- firmware (atualizar pelo navegador) ----------
+  '03 // atualização': '03 // update',
+  'Atualize pelo navegador': 'Update from your browser',
+  'A Hondaisuki já vem gravada de fábrica; aqui é só para atualizar. Sem baixar programa nenhum: ligue ela no computador com um cabo USB e clique em conectar.':
+    'The Hondaisuki comes ready from the factory; this is only for updates. No software to download: plug it into your computer with a USB cable and click connect.',
+  'versão // mais nova': 'version // latest',
   'Lançada em': 'Released',
   'Tamanho': 'Size',
-  'Placa': 'Board',
-  '⚡︎ Instalar agora': '⚡︎ Install now',
-  'Este navegador não consegue instalar. Abra o site no <b>Chrome</b> ou no <b>Edge</b> do computador, ou no Chrome do Android. No iPhone não funciona.':
-    'This browser can’t install. Open the site in <b>Chrome</b> or <b>Edge</b> on a computer, or in Chrome on Android. It doesn’t work on iPhone.',
-  'A instalação só funciona com o site aberto em <b>https://</b>.': 'Installing only works with the site opened over <b>https://</b>.',
+  'Na sua placa': 'On your board',
+  'conecte para ver': 'connect to see',
+  'Este navegador não consegue atualizar. Abra o site no <b>Chrome</b> ou no <b>Edge</b> de um computador. Pelo celular não dá.':
+    'This browser can’t update. Open the site in <b>Chrome</b> or <b>Edge</b> on a computer. It doesn’t work from a phone.',
+  'Mensagens da placa': 'Board messages',
   'Abra este site no Chrome ou no Edge': 'Open this site in Chrome or Edge',
-  'No computador. No Android também dá, com um adaptador de cabo (OTG).': 'On a computer. Android works too, with a cable adapter (OTG).',
+  'No computador. Pelo celular não dá.': 'On a computer. It doesn’t work from a phone.',
   'Ligue a Hondaisuki no computador': 'Plug the Hondaisuki into the computer',
-  'Use um cabo USB que passe dados: alguns cabos só carregam.': 'Use a USB cable that carries data: some cables only charge.',
+  'Tire ela do carro (ou leve o notebook até ela) e use um cabo USB que passe dados: alguns cabos só carregam. Ela precisa estar com um cartão SD.':
+    'Take it out of the car (or bring the laptop to it) and use a USB cable that carries data: some cables only charge. It needs an SD card inside.',
   'Escolha a porta': 'Pick the port',
   'Vai aparecer uma lista. Escolha a que tiver um nome como CP210x, CH340 ou USB Serial. Não aparece nada? Instale o driver <a href="https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers" rel="noopener">CP210x</a> ou <a href="https://www.wch-ic.com/downloads/CH341SER_EXE.html" rel="noopener">CH340</a>.':
     'A list will show up. Pick the one named something like CP210x, CH340 or USB Serial. Nothing shows up? Install the <a href="https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers" rel="noopener">CP210x</a> or <a href="https://www.wch-ic.com/downloads/CH341SER_EXE.html" rel="noopener">CH340</a> driver.',
-  'Atualizando? Não apague': 'Updating? Don’t erase',
-  'Se o instalador perguntar se quer apagar o aparelho, só apague na primeira vez. Apagar zera os seus ajustes e recordes.':
-    'If the installer asks whether to erase the device, only erase the first time. Erasing wipes your settings and records.',
-  'Espere cerca de 1 minuto': 'Wait about 1 minute',
-  'Não tire o cabo até terminar. Se não começar, segure o botão BOOT da placa enquanto clica em instalar.':
-    'Don’t unplug the cable until it’s done. If it doesn’t start, hold the board’s BOOT button while you click install.',
+  'Espere até aparecer "Pronto"': 'Wait until it says "Done"',
+  'Leva uns 2 minutos: o envio, a instalação e ela reiniciando sozinha. Não tire o cabo no meio. Se cair, é só conectar de novo: continua de onde parou.':
+    'It takes about 2 minutes: sending, installing and the board restarting on its own. Don’t unplug the cable halfway. If it drops, just connect again: it picks up where it left off.',
+  // mensagens do atualizar.js ({x} é trocado pelo valor)
+  '\u26A1\uFE0E Conectar a Hondaisuki': '\u26A1\uFE0E Connect the Hondaisuki',
+  'Aguarde…': 'Please wait…',
+  '{a} de {b}': '{a} of {b}',
+  '{a} de {b} · faltam cerca de {t}': '{a} of {b} · about {t} left',
+  'Nenhuma porta escolhida. Clique de novo e escolha a Hondaisuki na lista.': 'No port picked. Click again and pick the Hondaisuki from the list.',
+  'Não deu para baixar a atualização. Confira a internet e tente de novo.': 'Couldn’t download the update. Check your internet and try again.',
+  'A atualização baixada veio com defeito. Recarregue a página e tente de novo.': 'The downloaded update is damaged. Reload the page and try again.',
+  'A Hondaisuki não respondeu. Confira se escolheu a porta certa e se o cabo passa dados, e tente de novo.':
+    'The Hondaisuki didn’t answer. Check that you picked the right port and that the cable carries data, then try again.',
+  'Não deu para abrir a porta. Feche outros programas que estejam usando a Hondaisuki (como o monitor serial da IDE do Arduino) e tente de novo.':
+    'Couldn’t open the port. Close other programs using the Hondaisuki (like the Arduino IDE serial monitor) and try again.',
+  'Conectando… a Hondaisuki pode reiniciar ao ligar o cabo.': 'Connecting… the Hondaisuki may restart when the cable is plugged in.',
+  'A última atualização falhou e a Hondaisuki voltou para a versão anterior.': 'The last update failed and the Hondaisuki went back to the previous version.',
+  'Esta placa ({p}) não é compatível com esta atualização.': 'This board ({p}) isn’t compatible with this update.',
+  'Conectar outra Hondaisuki': 'Connect another Hondaisuki',
+  'A Hondaisuki precisa de um cartão SD para receber a atualização. Coloque um cartão e conecte de novo.':
+    'The Hondaisuki needs an SD card to receive the update. Insert a card and connect again.',
+  'Conectar de novo': 'Connect again',
+  'Sua Hondaisuki já tem a versão {a}, mais nova que a do site ({b}).': 'Your Hondaisuki already has version {a}, newer than the one on the site ({b}).',
+  'O cartão SD está cheio: a atualização precisa de {m} livres.': 'The SD card is full: the update needs {m} free.',
+  'Sua Hondaisuki já está atualizada na versão {v}. Se quiser, dá para instalar de novo.': 'Your Hondaisuki is already up to date on version {v}. You can install it again if you want.',
+  'Sua Hondaisuki está na versão {a}. A versão {b} está pronta para instalar.': 'Your Hondaisuki is on version {a}. Version {b} is ready to install.',
+  'Continuar de onde parou': 'Pick up where it left off',
+  'Instalar de novo': 'Install again',
+  'Atualizar para a {v}': 'Update to {v}',
+  'A Hondaisuki está sem cartão SD. Coloque um cartão e conecte de novo.': 'The Hondaisuki has no SD card. Insert a card and connect again.',
+  'O cartão SD da Hondaisuki está cheio. Libere espaço e tente de novo.': 'The Hondaisuki’s SD card is full. Free up some space and try again.',
+  'A Hondaisuki está ocupada com outra coisa (o app pode estar mandando algo). Espere um pouco e tente de novo.':
+    'The Hondaisuki is busy with something else (the app may be sending something). Wait a bit and try again.',
+  'A Hondaisuki parou de responder. Clique para tentar de novo: continua de onde parou.': 'The Hondaisuki stopped answering. Click to try again: it picks up where it left off.',
+  'A Hondaisuki recusou a atualização ({m}).': 'The Hondaisuki refused the update ({m}).',
+  'A Hondaisuki respondeu algo inesperado. Tente de novo.': 'The Hondaisuki gave an unexpected answer. Try again.',
+  'Continuando o envio de onde parou. Não tire o cabo.': 'Resuming the upload where it left off. Don’t unplug the cable.',
+  'Enviando a atualização. Não tire o cabo.': 'Sending the update. Don’t unplug the cable.',
+  'O envio falhou várias vezes no mesmo ponto. Confira o cabo e clique para tentar de novo: continua de onde parou.':
+    'The upload failed several times at the same spot. Check the cable and click to try again: it picks up where it left off.',
+  'Conferindo o arquivo na Hondaisuki…': 'Checking the file on the Hondaisuki…',
+  'O arquivo chegou com defeito na Hondaisuki. Tente de novo.': 'The file arrived damaged on the Hondaisuki. Try again.',
+  'Por segurança, a Hondaisuki não instala com o carro andando. Pare o carro e tente de novo.': 'For safety, the Hondaisuki won’t install while the car is moving. Stop the car and try again.',
+  'A Hondaisuki recusou o arquivo: a assinatura não confere. Não instalou nada; a versão atual continua.':
+    'The Hondaisuki refused the file: the signature doesn’t match. Nothing was installed; the current version stays.',
+  'A Hondaisuki não achou o arquivo recebido. Tente de novo para enviar outra vez.': 'The Hondaisuki couldn’t find the received file. Try again to send it once more.',
+  'A Hondaisuki não instala uma versão mais antiga que a dela.': 'The Hondaisuki won’t install a version older than its own.',
+  'Esta atualização não é para esta placa. Não instalou nada.': 'This update isn’t for this board. Nothing was installed.',
+  'Instalando. A tela da Hondaisuki mostra ATUALIZANDO e ela reinicia sozinha. Não tire o cabo.':
+    'Installing. The Hondaisuki’s screen shows ATUALIZANDO and it restarts on its own. Don’t unplug the cable.',
+  'A Hondaisuki parou de responder. Clique para tentar de novo.': 'The Hondaisuki stopped answering. Click to try again.',
+  'A Hondaisuki recusou a instalação ({m}).': 'The Hondaisuki refused to install ({m}).',
+  'A versão nova falhou e a Hondaisuki voltou para a anterior ({v}). Seus ajustes continuam lá.':
+    'The new version failed and the Hondaisuki went back to the previous one ({v}). Your settings are still there.',
+  'Tentar de novo': 'Try again',
+  'Ela reiniciou na versão {v}. Esperando a confirmação…': 'It restarted on version {v}. Waiting for confirmation…',
+  'Pronto: sua Hondaisuki está na versão {v}. Já pode tirar o cabo.': 'Done: your Hondaisuki is on version {v}. You can unplug the cable now.',
+  'Ela reiniciou, mas a confirmação não chegou a tempo. Clique para conferir a versão dela.': 'It restarted, but the confirmation didn’t arrive in time. Click to check its version.',
+  'A Hondaisuki não voltou a responder depois de instalar. Clique para conferir a versão dela.': 'The Hondaisuki didn’t answer again after installing. Click to check its version.',
+  'Conferir': 'Check',
+  'A conexão com a Hondaisuki caiu. Confira o cabo e conecte de novo: a atualização continua de onde parou.':
+    'The connection to the Hondaisuki dropped. Check the cable and connect again: the update picks up where it left off.',
+  'Algo deu errado. Tente de novo.': 'Something went wrong. Try again.',
+  'Esta Hondaisuki tem um firmware antigo, que não atualiza pelo cabo. Fale com quem gravou a sua placa.':
+    'This Hondaisuki has old firmware that can’t update over the cable. Talk to whoever flashed your board.',
+  'O firmware desta Hondaisuki foi gravado sem as chaves de atualização. Fale com quem gravou a sua placa.':
+    'This Hondaisuki’s firmware was flashed without the update keys. Talk to whoever flashed your board.',
+  'Problema no cartão SD da Hondaisuki. Confira o cartão (ou troque por outro) e tente de novo.':
+    'Problem with the Hondaisuki’s SD card. Check the card (or swap it for another) and try again.',
+  'A Hondaisuki recusou o arquivo: o formato está errado. Não instalou nada.': 'The Hondaisuki refused the file: the format is wrong. Nothing was installed.',
+  'A atualização não cabe na memória desta Hondaisuki. Não instalou nada.': 'The update doesn’t fit in this Hondaisuki’s memory. Nothing was installed.',
+  'Ainda não tem atualização publicada aqui. Quando sair uma versão nova, ela aparece nesta página.':
+    'No update has been published here yet. When a new version comes out, it shows up on this page.',
 
   // ---------- app ----------
   'O painel no seu celular': 'The dash on your phone',

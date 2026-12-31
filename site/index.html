@@ -52,9 +52,8 @@
 }
 </script>
 <link rel="preload" href="fontes/cinzel.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilo.css?v=2">
+<link rel="stylesheet" href="estilo.css?v=3">
 <script>document.documentElement.classList.add('js')</script>
-<script type="module" src="https://unpkg.com/esp-web-tools@10.5.2/dist/web/install-button.js?module"></script>
 </head>
 <body>
 
@@ -74,7 +73,7 @@
     <a href="#arte">Arte</a>
   </nav>
   <button id="idioma" class="topo__idioma" type="button" lang="en" aria-label="View the site in English">EN</button>
-  <a class="botao botao--cheio botao--pequeno topo__cta" href="#firmware">Instalar</a>
+  <a class="botao botao--cheio botao--pequeno topo__cta" href="#firmware">Atualizar</a>
   <button id="abrirMenu" class="topo__menu" aria-expanded="false" aria-controls="menu">
     <span></span><span></span><span></span><b>Menu</b>
   </button>
@@ -98,7 +97,7 @@
       <b>Isuki</b>, que reage à sua pilotagem.
     </p>
     <div class="heroi__acoes">
-      <a class="botao botao--cheio" href="#firmware">&#9889;&#xFE0E; Instalar o firmware</a>
+      <a class="botao botao--cheio" href="#firmware">&#9889;&#xFE0E; Atualizar o firmware</a>
       <a class="botao botao--linha" href="#app">&#9825; Conheça o app</a>
     </div>
     <ul class="heroi__specs" aria-label="Destaques">
@@ -212,36 +211,35 @@
 <!-- ============================ FIRMWARE ============================ -->
 <section id="firmware" class="secao">
   <header class="secao__titulo revela">
-    <p class="rotulo">03 // instalação</p>
-    <h2>Instale pelo navegador</h2>
-    <p class="secao__sub">Sem baixar programa nenhum: ligue a Hondaisuki no computador com um cabo USB e clique em instalar.</p>
+    <p class="rotulo">03 // atualização</p>
+    <h2>Atualize pelo navegador</h2>
+    <p class="secao__sub">A Hondaisuki já vem gravada de fábrica; aqui é só para atualizar. Sem baixar programa nenhum: ligue ela no computador com um cabo USB e clique em conectar.</p>
   </header>
-  <div class="flasher revela">
+  <div class="flasher revela" id="atualizar">
     <div class="flasher__ficha moldura">
-      <span class="moldura__rotulo">versão // estável</span>
-      <p class="flasher__versao">v<span data-v="fw.versao">0.4</span></p>
+      <span class="moldura__rotulo">versão // mais nova</span>
+      <p class="flasher__versao">v<span id="at-versao" data-v="fw.versao">0.4</span></p>
       <ul class="lista-hud">
-        <li><span>Lançada em</span><b data-v="fw.data">--</b></li>
-        <li><span>Tamanho</span><b data-v="fw.tamanho">--</b></li>
-        <li><span>Placa</span><b>ESP32 DevKit</b></li>
+        <li><span>Lançada em</span><b id="at-data" data-v="fw.data">--</b></li>
+        <li><span>Tamanho</span><b id="at-tam" data-v="fw.tamanho">--</b></li>
+        <li><span>Na sua placa</span><b id="at-placa">conecte para ver</b></li>
       </ul>
-      <esp-web-install-button manifest="firmware/manifest.json">
-        <button slot="activate" class="botao botao--cheio botao--largo">&#9889;&#xFE0E; Instalar agora</button>
-        <div slot="unsupported" class="aviso corte">
-          Este navegador não consegue instalar. Abra o site no <b>Chrome</b> ou no <b>Edge</b> do
-          computador, ou no Chrome do Android. No iPhone não funciona.
-        </div>
-        <div slot="not-allowed" class="aviso corte">A instalação só funciona com o site aberto em <b>https://</b>.</div>
-      </esp-web-install-button>
+      <p class="atualizar__notas" id="at-notas" hidden></p>
+      <div class="aviso corte" id="at-semnav" hidden>Este navegador não consegue atualizar. Abra o site no <b>Chrome</b> ou no <b>Edge</b> de um computador. Pelo celular não dá.</div>
+      <p class="atualizar__nota" id="at-nota" hidden></p>
+      <p class="atualizar__estado" id="at-estado" role="status" aria-live="polite"></p>
+      <div class="atualizar__barra" id="at-barra" hidden><i></i></div>
+      <p class="atualizar__progresso" id="at-progresso" hidden></p>
+      <button class="botao botao--cheio botao--largo" id="at-botao" type="button" hidden></button>
+      <details class="atualizar__log"><summary>Mensagens da placa</summary><pre id="at-log"></pre></details>
     </div>
     <ol class="passos">
-      <li><b>Abra este site no Chrome ou no Edge</b><span>No computador. No Android também dá, com um adaptador de cabo (OTG).</span></li>
-      <li><b>Ligue a Hondaisuki no computador</b><span>Use um cabo USB que passe dados: alguns cabos só carregam.</span></li>
+      <li><b>Abra este site no Chrome ou no Edge</b><span>No computador. Pelo celular não dá.</span></li>
+      <li><b>Ligue a Hondaisuki no computador</b><span>Tire ela do carro (ou leve o notebook até ela) e use um cabo USB que passe dados: alguns cabos só carregam. Ela precisa estar com um cartão SD.</span></li>
       <li><b>Escolha a porta</b><span>Vai aparecer uma lista. Escolha a que tiver um nome como CP210x, CH340 ou USB Serial. Não aparece nada? Instale o driver
         <a href="https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers" rel="noopener">CP210x</a> ou
         <a href="https://www.wch-ic.com/downloads/CH341SER_EXE.html" rel="noopener">CH340</a>.</span></li>
-      <li class="passos__alerta"><b>Atualizando? Não apague</b><span>Se o instalador perguntar se quer apagar o aparelho, só apague na primeira vez. Apagar zera os seus ajustes e recordes.</span></li>
-      <li><b>Espere cerca de 1 minuto</b><span>Não tire o cabo até terminar. Se não começar, segure o botão BOOT da placa enquanto clica em instalar.</span></li>
+      <li class="passos__alerta"><b>Espere até aparecer "Pronto"</b><span>Leva uns 2 minutos: o envio, a instalação e ela reiniciando sozinha. Não tire o cabo no meio. Se cair, é só conectar de novo: continua de onde parou.</span></li>
     </ol>
   </div>
 </section>
@@ -379,7 +377,8 @@
 </footer>
 
 <script src="isuki-fun.js?v=2"></script>
-<script src="site.js?v=2"></script>
-<script src="idioma.js?v=3"></script>
+<script src="site.js?v=3"></script>
+<script src="idioma.js?v=4"></script>
+<script src="atualizar.js?v=1"></script>
 </body>
 </html>

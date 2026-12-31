@@ -176,7 +176,7 @@ for (const a of abas) {
   });
 }
 
-// ---------- versões (site/versoes.json, escrito por ferramentas/atualizar-binarios.mjs) ----------
+// ---------- versões (site/versoes.json, escrito por ferramentas/publicar-firmware.mjs) ----------
 fetch('versoes.json', { cache: 'no-cache' }).then((r) => r.json()).then((v) => {
   for (const el of $$('[data-v]')) {
     const [grupo, campo] = el.dataset.v.split('.');
